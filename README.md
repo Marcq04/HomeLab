@@ -31,6 +31,13 @@
 * **DDNS:** **DuckDNS** script maintaining dynamic IP updates for external subdomain access (`*.duckdns.org`).
 * **Media Backend:** **Jellyfin Media Server** hardware-accelerated streaming.
 ![Jellyfin Media Server](images/Jellyfin_media.png)
+### Immich (Photo & Video Backup)
+
+Self-hosted photo and video management with separate user accounts, shared family albums, and remote access over Tailscale.
+
+- **Runtime:** Docker Desktop
+- **Remote Access:** Tailscale (no public port forwarding required)
+- **Resources:** [Immich Documentation](https://docs.immich.app/) · [Immich on GitHub](https://github.com/immich-app/immich)
 
 ---
 
