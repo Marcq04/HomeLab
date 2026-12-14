@@ -38,6 +38,7 @@ Self-hosted photo and video management with separate user accounts, shared famil
 - **Runtime:** Docker Desktop
 - **Remote Access:** Tailscale (no public port forwarding required)
 - **Resources:** [Immich Documentation](https://docs.immich.app/) · [Immich on GitHub](https://github.com/immich-app/immich)
+![Immich](images/Immich_screenshot.png)
 
 ---
 
