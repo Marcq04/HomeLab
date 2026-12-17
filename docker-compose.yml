@@ -17,6 +17,6 @@ services:
 
 volumes:
   npm-data:
-    name: npm-data[cite: 2]
+    name: npm-data
   npm-letsencrypt:
     name: npm-letsencrypt
