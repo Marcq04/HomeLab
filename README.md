@@ -19,8 +19,8 @@
 | **Guest / IoT** | Subnet Isolated | Guest & Smart Devices | Isolated from core LAN and DMZ |
 
 
-![Home Lab Network Diagram](images/Network_Diagram3.png)
-![VLAN tagging](images/VLAN_tagging3.png)
+![Home Lab Network Diagram](images/Network_Diagram4.png)
+![VLAN tagging](images/VLAN_tagging4.png)
 
 ---
 
