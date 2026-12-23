@@ -17,12 +17,13 @@
 | **VLAN 67** | `192.168.67.0/24` | Isolated KID Zone | Provides another dedicated network specifically towards kids with restricted access to certain domains and apps using AdGuard Home DNS |
 | **VLAN 20** | `192.168.20.0/24` | Isolated Resident Zone | Provides another dedicated network specifically towards trusted family members and separates personal family devices from VLAN 1 to VLAN 20 |
 | **VLAN 40** | `192.168.40.0/24` | Isolated Admin Zone | Dedicated Admin Zone for PC |
+| **VLAN 30** | `192.168.30.0/24` | Isolated Guest Zone | Guest Network |
 ### OpenWrt's Isolated Zones
-| **Guest / IoT** | Subnet Isolated | Guest & Smart Devices | Isolated from core LAN, DMZ, and Admin |
+| **IoT** | Subnet Isolated | Smart Devices | Isolated from core LAN, DMZ, and Admin |
 
 
-![Home Lab Network Diagram](images/Network_Diagram4.png)
-![VLAN tagging](images/VLAN_tagging4.png)
+![Home Lab Network Diagram](images/Network_Diagram5.png)
+![VLAN tagging](images/VLAN_tagging5.png)
 
 ---
 
